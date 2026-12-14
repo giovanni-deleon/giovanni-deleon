@@ -2,8 +2,7 @@
 
 :test_tube: I'm a software engineer based in San Antonio, Texas.
 
-:floppy_disk: My team and I are currently working on a desktop app that works as a To-Do list while
-doubling as a digital pet that keeps you company.
+:floppy_disk: I'm currently working on a year long independent video game set in an overpopulated earth..
 
 :octocat: The languages I program with include Java, JavaFX, C, C++, and Python. Some tools I use include Git, IntelliJ, Linux, Windows, SceneBuilder, and Rufus.
 
